@@ -1,0 +1,36 @@
+# Object files
+*.o
+*.host.o
+
+# Dependency files
+*.d
+
+# Generated headers
+mqjs_stdlib.h
+mquickjs_atom.h
+example_stdlib.h
+
+# Build tools (host binaries for stdlib generation)
+mqjs_stdlib
+example_stdlib
+
+# Main executables
+mqjs
+example
+
+# Test programs
+dtoa_test
+libm_test
+rempio2_test
+
+# Test artifacts
+*.bin
+
+# Editor backups
+*~
+
+# Windows executables
+*.exe
+
+# Conductor workspace
+.context/
